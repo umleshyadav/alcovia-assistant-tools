@@ -11,6 +11,8 @@ pip install -r requirements.txt
 uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
 
+Interactive Swagger docs are available at `/docs` once the server is running.
+
 Run the test suite:
 
 ```bash
